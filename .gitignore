@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+data/
+vault_export/
+*.db
+*.sqlite*
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store
+*.log

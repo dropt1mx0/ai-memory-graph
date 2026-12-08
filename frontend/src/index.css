@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "highlight.js/styles/github-dark.css";
+
+:root {
+  color-scheme: dark;
+  --atlas-void: #0b0c10;
+  --atlas-panel: #12141a;
+  --atlas-elevated: #181b23;
+  --atlas-border: #232734;
+  --atlas-ink: #f4f1ea;
+  --atlas-muted: #8b92a5;
+  --atlas-amber: #f59e0b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--atlas-void);
+  color: var(--atlas-ink);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-display {
+  font-family: "Syne", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Cartographic dot-grid background for observatory and atlas surfaces */
+.atlas-grid-bg {
+  background-color: #0b0c10;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.08), transparent 55%),
+    radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+/* Subtle telemetry scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272b38;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4054;
+}
+
+/* Markdown prose inside ReaderPanel */
+.obs-markdown pre {
+  margin: 0;
+  padding: 0.875rem 1rem;
+  overflow-x: auto;
+  background: #0a0b0f !important;
+  border-radius: 0 0 0.5rem 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.obs-markdown code:not(pre code) {
+  font-family: "JetBrains Mono", monospace;
+  background: #1b1f2a;
+  color: #fbbf24;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.78rem;
+}
+
+.obs-markdown p {
+  margin: 0.5rem 0;
+  line-height: 1.62;
+}
+
+.obs-markdown ul,
+.obs-markdown ol {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+.obs-markdown ul {
+  list-style-type: disc;
+}
+
+.obs-markdown ol {
+  list-style-type: decimal;
+}
+
+.obs-markdown h1,
+.obs-markdown h2,
+.obs-markdown h3 {
+  font-family: "Syne", "Plus Jakarta Sans", sans-serif;
+  margin: 0.9rem 0 0.4rem;
+  font-weight: 700;
+  color: #f4f1ea;
+}
+
+.obs-markdown a {
+  color: #f59e0b;
+  text-decoration: underline;
+}
+
+.obs-markdown blockquote {
+  border-left: 2px solid #f59e0b;
+  padding-left: 0.75rem;
+  color: #9ca3af;
+  margin: 0.5rem 0;
+}

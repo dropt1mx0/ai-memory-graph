@@ -1,0 +1,24 @@
+[
+  {
+    "header": "Gemini Apps",
+    "title": "Prompted Как организовать Obsidian граф знаний для AI-чатов?",
+    "time": "2026-12-02T09:15:00Z",
+    "products": ["Gemini Apps"],
+    "safeHtmlItem": [
+      {
+        "html": "<p>Сделай двухуровневую таксономию: <strong>Domain</strong> и <strong>Subdomain</strong>, а связи строй через общие <code>entities</code>.</p><pre><code>[[AI Memory Graph]]\n[[FastAPI]]</code></pre>"
+      }
+    ]
+  },
+  {
+    "header": "Gemini Apps",
+    "title": "Prompted Набросай концепт визуализации узлов в react-force-graph-2d",
+    "time": "2026-12-02T10:00:00Z",
+    "products": ["Gemini Apps"],
+    "safeHtmlItem": [
+      {
+        "html": "<p>Окрашивай узлы по источнику (ChatGPT, Claude, Gemini, Codex) и подсвечивай соседей при клике.</p>"
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "chatgpt-conv-001",
+    "conversation_id": "chatgpt-conv-001",
+    "title": "Three.js Shader Ocean & React Fiber",
+    "create_time": 1733040000.0,
+    "update_time": 1733040600.0,
+    "default_model_slug": "gpt-4o",
+    "current_node": "node-4",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": ["sys-1"]
+      },
+      "sys-1": {
+        "id": "sys-1",
+        "parent": "root",
+        "children": ["node-1"],
+        "message": {
+          "id": "sys-1",
+          "author": { "role": "system" },
+          "create_time": 1733040001.0,
+          "content": { "content_type": "text", "parts": ["You are a senior graphics engineer."] }
+        }
+      },
+      "node-1": {
+        "id": "node-1",
+        "parent": "sys-1",
+        "children": ["node-2-old", "node-2"],
+        "message": {
+          "id": "node-1",
+          "author": { "role": "user" },
+          "create_time": 1733040010.0,
+          "content": { "content_type": "text", "parts": ["Как сделать water shader в React Three Fiber с нормалями?"] }
+        }
+      },
+      "node-2-old": {
+        "id": "node-2-old",
+        "parent": "node-1",
+        "children": [],
+        "message": {
+          "id": "node-2-old",
+          "author": { "role": "assistant" },
+          "create_time": 1733040020.0,
+          "content": { "content_type": "text", "parts": ["Устаревшая ветка ответа, не должна попасть в активную историю."] }
+        }
+      },
+      "node-2": {
+        "id": "node-2",
+        "parent": "node-1",
+        "children": ["node-3"],
+        "message": {
+          "id": "node-2",
+          "author": { "role": "assistant" },
+          "create_time": 1733040030.0,
+          "metadata": { "model_slug": "gpt-4o" },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Используй `shaderMaterial` из `@react-three/drei` и передавай `uTime` в `useFrame`:\n```glsl\nuniform float uTime;\nvarying vec2 vUv;\nvoid main() {\n  gl_FragColor = vec4(0.1, 0.5, 0.8, 1.0);\n}\n```"
+            ]
+          }
+        }
+      },
+      "node-3": {
+        "id": "node-3",
+        "parent": "node-2",
+        "children": ["node-4"],
+        "message": {
+          "id": "node-3",
+          "author": { "role": "user" },
+          "create_time": 1733040100.0,
+          "content": { "content_type": "text", "parts": ["Добавь также Fresnel-отражение."] }
+        }
+      },
+      "node-4": {
+        "id": "node-4",
+        "parent": "node-3",
+        "children": [],
+        "message": {
+          "id": "node-4",
+          "author": { "role": "assistant" },
+          "create_time": 1733040150.0,
+          "content": {
+            "content_type": "text",
+            "parts": ["Вычисли `float fresnel = pow(1.0 - max(dot(viewDir, normal), 0.0), 3.0);` во fragment shader."]
+          }
+        }
+      }
+    }
+  }
+]
